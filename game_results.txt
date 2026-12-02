@@ -1,0 +1,85 @@
+Player 1 got a 2
+Computer got a 1
+Total points - Player 1: 2, Computer: 1
+Player 1 is ahead.
+Player 1 got a 1
+Computer got a 4
+Total points - Player 1: 3, Computer: 5
+Computer is ahead.
+Player 1 got a 4
+Computer got a 2
+Total points - Player 1: 7, Computer: 7
+The total points are tied.
+Player 1 got a 3
+Computer got a 5
+Total points - Player 1: 10, Computer: 12
+Computer is ahead.
+Player 1 got a 3
+Computer got a 6
+Total points - Player 1: 13, Computer: 18
+Computer is ahead.
+Player 1 got a 4
+Computer got a 3
+Total points - Player 1: 17, Computer: 21
+Computer is ahead.
+Player 1 got a 2
+Computer got a 3
+Total points - Player 1: 19, Computer: 24
+Computer is ahead.
+Player 1 got a 5
+Computer got a 6
+Total points - Player 1: 24, Computer: 30
+Computer is ahead.
+Player 1 got a 3
+Computer got a 4
+Total points - Player 1: 27, Computer: 34
+Computer is ahead.
+Player 1 got a 3
+Computer got a 6
+Total points - Player 1: 30, Computer: 40
+Computer is ahead.
+Player 1 got a 2
+Computer got a 1
+Total points - Player 1: 32, Computer: 41
+Computer is ahead.
+Player 1 got a 1
+Computer got a 1
+Total points - Player 1: 33, Computer: 42
+Computer is ahead.
+Player 1 got a 6
+Computer got a 1
+Total points - Player 1: 39, Computer: 43
+Computer is ahead.
+Player 1 got a 6
+Computer got a 5
+Total points - Player 1: 45, Computer: 48
+Computer is ahead.
+Player 1 got a 1
+Computer got a 2
+Total points - Player 1: 46, Computer: 50
+Computer is ahead.
+Player 1 got a 5
+Computer got a 5
+Total points - Player 1: 51, Computer: 55
+Computer is ahead.
+Player 1 got a 2
+Computer got a 5
+Total points - Player 1: 53, Computer: 60
+Computer is ahead.
+Player 1 got a 5
+Computer got a 1
+Total points - Player 1: 58, Computer: 61
+Computer is ahead.
+Player 1 got a 6
+Computer got a 6
+Total points - Player 1: 64, Computer: 67
+Computer is ahead.
+Player 1 got a 5
+Computer got a 2
+Total points - Player 1: 69, Computer: 69
+The total points are tied.
+Player 1 got a 6
+Computer got a 5
+Total points - Player 1: 75, Computer: 74
+Player 1 is ahead.
+Final result: Player 1 wins with 75 points to the Computer's 74.
