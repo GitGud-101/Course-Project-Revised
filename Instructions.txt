@@ -1,0 +1,1 @@
+To run the program, click the Roll program and initiate it. To play the game, type Roll in the console and continue to roll until you want the same to end. To end the game, type Quit in the console and the game results will display in the console and a text file will be created with the history of the rolls in sequential order.
